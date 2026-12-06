@@ -1,0 +1,20 @@
+{
+  "name": "memory_tempfile",
+  "package": "memory-tempfile",
+  "version": "1.0.0",
+  "title": "مكتبة memory_tempfile — مكتبة memory_tempfile للغة APL للغة APL",
+  "description": "مكتبة memory_tempfile للغة APL. كلمات عربية للغة APL تلف حزمة memory_tempfile.",
+  "entry": "memory_tempfile_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "memory-tempfile"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "memory_tempfile"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-memory_tempfile"
+}
